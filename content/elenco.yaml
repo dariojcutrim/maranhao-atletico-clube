@@ -1,4 +1,4 @@
-title: Elenco Profissinal 2026
+title: Elenco Profissinal 2027
 intro: Conheça os atletas que defendem o quadricolor maranhense em campo.
 groups:
   - position: Goleiros
@@ -13,7 +13,7 @@ groups:
         role: ''
         number: '12'
         nationality: ''
-      - photo: /assets/img/elenco/CAUÊ.jpg
+      - photo: /assets/img/elenco/CAUE.jpg
         name: Cauê
         role: ''
         number: '23'
@@ -25,10 +25,10 @@ groups:
         role: ''
         number: ''
         nationality: ''
-      - photo: /assets/img/elenco/TIBURCIO.jpg
-        name: Marcos Tibúrcio
+      - photo: /assets/img/elenco/VIEIRA.jpg
+        name: Wellington Vieira
         role: ''
-        number: '14'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/ALMEIDA.jpg
         name: Luis Felipe Almeida
@@ -45,30 +45,30 @@ groups:
         role: ''
         number: '6'
         nationality: ''
-      - photo: /assets/img/elenco/LUCÃO.jpg
-        name: Lucão
+      - photo: /assets/img/elenco/JÚLIO.jpg
+        name: Julio Nascimento
         role: ''
-        number: '13'
+        number: ''
         nationality: ''
-      - photo: /assets/img/elenco/RADIJA.jpg
+      - photo: /assets/img/elenco/ANDRÉ-RADIJA.jpg
         name: André Radija
         role: ''
         number: '16'
         nationality: ''
-      - photo: /assets/img/elenco/IRAN.jpg.jpeg
+      - photo: /assets/img/elenco/IRAN.jpg
         name: Iran Sidny
         role: ''
         number: '4'
         nationality: ''
-      - photo: /assets/img/elenco/MAURICIO.jpg
+      - photo: /assets/img/elenco/MAURÍCIO.jpg
         name: Maurício
         role: ''
         number: '25'
         nationality: ''
-      - photo: /assets/img/elenco/BALL.jpg
-        name: Ball
+      - photo: /assets/img/elenco/IGOR-NUNES.jpg
+        name: Igor Nunes
         role: ''
-        number: '2'
+        number: ''
         nationality: ''
   - position: Meio-campistas
     players:
