@@ -2,7 +2,7 @@
 title: Em dois períodos, o quadricolor segue sua preparação
 date: 2026-12-03
 category: Boletim de treino
-image: /assets/img/noticias/WhatsApp Image 2026-12-15 at 11.21.35.jpeg
+image: /assets/img/noticias/WhatsApp Image 2026-12-15 at 11.20.52.jpeg
 image_alt: ''
 image_credit: ''
 summary: O elenco do bode fez trabalho em dois períodos nesta quinta feira (03).
