@@ -2,7 +2,7 @@
 title: Maranhão Atlético se reapresenta nesta segunda feira para a pré temporada 2027
 date: 2026-11-30
 category: Notícias do clube
-image: /assets/img/noticias/WhatsApp Image 2026-12-15 at 09.11.47 (1).jpeg
+image: /assets/img/noticias/WhatsApp Image 2026-12-15 at 09.11.47.jpeg
 image_alt: ''
 image_credit: ''
 summary: O quadricolor iniciou sua pre temporada nesta segunda feira (30) no CT Parque Valério Monteiro
