@@ -70,32 +70,37 @@ groups:
         role: ''
         number: ''
         nationality: ''
+      - photo: /assets/img/elenco/CARLOS-EDUARDO.jpg
+        name: Carlos Eduardo
+        role: ''
+        number: ''
+        nationality: ''
   - position: Meio-campistas
     players:
-      - photo: /assets/img/elenco/VANDER.jpg
-        name: Vander
+      - photo: /assets/img/elenco/FELIPE-PARÁ.jpg
+        name: Felipe Pará
         role: ''
-        number: '8'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/RAILSON.jpg
         name: Railson Carvalho
         role: ''
-        number: '5'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/JORGE.jpg
         name: Jorge Rocha
         role: ''
-        number: '10'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/PEU.jpg
         name: Peu
         role: ''
-        number: '27'
+        number: ''
         nationality: ''
-      - photo: /assets/img/elenco/ROSIVAN.jpg
-        name: Rosivan
+      - photo: /assets/img/elenco/Guthierres.jpg
+        name: Guthierres
         role: ''
-        number: '15'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/PEDRO-LUCAS.jpg
         name: Pedro Lucas
