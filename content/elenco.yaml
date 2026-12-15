@@ -6,17 +6,17 @@ groups:
       - photo: /assets/img/elenco/JENA.jpg
         name: Jean Pereira
         role: ''
-        number: '1'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/VITÃO.jpg
         name: Victor Guilherme
         role: ''
-        number: '12'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/CAUE.jpg
         name: Cauê
         role: ''
-        number: '23'
+        number: ''
         nationality: ''
   - position: Defensores
     players:
@@ -38,12 +38,12 @@ groups:
       - photo: /assets/img/elenco/FERNANDO.jpg
         name: Edson Fernando Diniz
         role: ''
-        number: '3'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/LUCAS-SANTOS.jpg
         name: Lucas Santos
         role: ''
-        number: '6'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/JÚLIO.jpg
         name: Julio Nascimento
@@ -53,17 +53,17 @@ groups:
       - photo: /assets/img/elenco/ANDRÉ-RADIJA.jpg
         name: André Radija
         role: ''
-        number: '16'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/IRAN.jpg
         name: Iran Sidny
         role: ''
-        number: '4'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/MAURÍCIO.jpg
         name: Maurício
         role: ''
-        number: '25'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/IGOR-NUNES.jpg
         name: Igor Nunes
@@ -109,35 +109,35 @@ groups:
         nationality: ''
   - position: Atacantes
     players:
-      - photo: /assets/img/elenco/WILL.jpg
-        name: Will Viana
+      - photo: /assets/img/elenco/FABRÍCIO.jpg
+        name: Fabrício
         role: ''
-        number: '17'
+        number: ''
         nationality: ''
-      - photo: /assets/img/elenco/FELIPE-CRUZ.jpg
-        name: Felipe Cruz
+      - photo: /assets/img/elenco/JOÃO-CELERI.jpg
+        name: João Celeri
         role: ''
-        number: '29'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/PIMENTINHA.jpg
         name: Pimentinha
         role: ''
         number: '11'
         nationality: ''
-      - photo: /assets/img/elenco/LUÍS-GUSTAVI.jpg
+      - photo: /assets/img/elenco/LUÍS-GUSTAVO.jpg
         name: Luís Gustavo
         role: ''
-        number: '26'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/KESSINHO.jpg
         name: Kessinho
         role: ''
-        number: '7'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/RAFAEL.jpg
         name: Rafael
         role: ''
-        number: '19'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/VAGALUME.jpg
         name: Vagalume
