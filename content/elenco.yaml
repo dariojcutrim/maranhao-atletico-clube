@@ -3,7 +3,7 @@ intro: Conheça os atletas que defendem o quadricolor maranhense em campo.
 groups:
   - position: Goleiros
     players:
-      - photo: /assets/img/elenco/JENA.jpg
+      - photo: /assets/img/elenco/PLOTAGEM-MARANHÃO.jpg
         name: Jean Pereira
         role: ''
         number: ''
@@ -15,6 +15,11 @@ groups:
         nationality: ''
       - photo: /assets/img/elenco/CAUE.jpg
         name: Cauê
+        role: ''
+        number: ''
+        nationality: ''
+      - photo: /assets/img/elenco/PLOTAGEM-CARLOS-EDUARDO.jpg
+        name: Carlos Eduardo
         role: ''
         number: ''
         nationality: ''
@@ -107,6 +112,16 @@ groups:
         role: ''
         number: ''
         nationality: ''
+      - photo: /assets/img/elenco/PLOTAGEM-RHUAN.jpg
+        name: Rhuan Silva
+        role: ''
+        number: ''
+        nationality: ''
+      - photo: /assets/img/elenco/PEDRO-HENRIQUE.jpg
+        name: Pedro Henrique
+        role: ''
+        number: ''
+        nationality: ''
   - position: Atacantes
     players:
       - photo: /assets/img/elenco/FABRÍCIO.jpg
@@ -139,25 +154,10 @@ groups:
         role: ''
         number: ''
         nationality: ''
-      - photo: /assets/img/elenco/VAGALUME.jpg
-        name: Vagalume
+      - photo: /assets/img/elenco/ELISEU-MANUEL.jpg
+        name: Eliseu Manuel
         role: ''
-        number: '20'
-        nationality: ''
-      - photo: /assets/img/elenco/ERVERSON.jpg
-        name: Erverson
-        role: ''
-        number: '9'
-        nationality: ''
-      - photo: /assets/img/elenco/RICHARLES.jpg
-        name: Richarles
-        role: ''
-        number: '21'
-        nationality: ''
-      - photo: /assets/img/elenco/RONALD.jpg
-        name: Ronald
-        role: ''
-        number: '22'
+        number: ''
         nationality: ''
   - position: Comissão Técnica
     players:
