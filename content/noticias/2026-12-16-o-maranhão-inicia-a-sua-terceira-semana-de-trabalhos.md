@@ -1,7 +1,7 @@
 ---
 title: O Maranhão inicia a sua terceira semana de trabalhos visando a temporada 2027
 date: 2026-12-14
-category: Boletim de treino
+category: Preparação
 image: /assets/img/noticias/WhatsApp Image 2026-12-15 at 11.20.52 (1).jpeg
 image_alt: ''
 image_credit: IURY OLIVEIRA / MAC
