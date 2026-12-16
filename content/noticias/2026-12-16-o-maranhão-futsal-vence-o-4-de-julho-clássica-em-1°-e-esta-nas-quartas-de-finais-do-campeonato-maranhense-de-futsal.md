@@ -1,7 +1,7 @@
 ---
 title: O Maranhão Futsal vence o 4 de julho, clássica em 1° e esta nas quartas de finais do Campeonato Maranhense de Futsal
 date: 2026-12-08
-category: Notícias do clube
+category: Resultados
 image: /assets/img/noticias/WhatsApp Image 2026-12-16 at 08.29.37.jpeg
 image_alt: ''
 image_credit: ''
