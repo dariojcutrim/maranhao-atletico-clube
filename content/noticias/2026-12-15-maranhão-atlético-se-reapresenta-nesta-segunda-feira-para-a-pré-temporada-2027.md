@@ -1,7 +1,7 @@
 ---
 title: Maranhão Atlético se apresenta nesta segunda feira para a pré temporada 2027
 date: 2026-11-30
-category: Notícias do clube
+category: Preparação
 image: /assets/img/noticias/WhatsApp Image 2026-12-15 at 09.11.47.jpeg
 image_alt: ''
 image_credit: IURY OLIVEIRA / MAC
