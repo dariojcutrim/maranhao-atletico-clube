@@ -6,158 +6,158 @@ groups:
       - photo: /assets/img/elenco/PLOTAGEM-MARANHÃO.jpg
         name: Jean Pereira
         role: ''
-        number: ''
+        number: '1'
         nationality: ''
       - photo: /assets/img/elenco/VITÃO.jpg
         name: Victor Guilherme
         role: ''
-        number: ''
+        number: '12'
         nationality: ''
       - photo: /assets/img/elenco/CAUE.jpg
         name: Cauê
         role: ''
-        number: ''
+        number: '23'
         nationality: ''
       - photo: /assets/img/elenco/PLOTAGEM-CARLOS-EDUARDO.jpg
         name: Carlos Eduardo
         role: ''
-        number: ''
+        number: '33'
         nationality: ''
   - position: Defensores
     players:
       - photo: /assets/img/elenco/NEGUEBA.jpg
         name: Rodrigo Negueba
         role: ''
-        number: ''
+        number: '2'
         nationality: ''
       - photo: /assets/img/elenco/VIEIRA.jpg
         name: Wellington Vieira
         role: ''
-        number: ''
+        number: '14'
         nationality: ''
       - photo: /assets/img/elenco/ALMEIDA.jpg
         name: Luis Felipe Almeida
         role: ''
-        number: ''
+        number: '30'
         nationality: ''
       - photo: /assets/img/elenco/FERNANDO.jpg
         name: Edson Fernando Diniz
         role: ''
-        number: ''
+        number: '13'
         nationality: ''
       - photo: /assets/img/elenco/LUCAS-SANTOS.jpg
         name: Lucas Santos
         role: ''
-        number: ''
+        number: '6'
         nationality: ''
       - photo: /assets/img/elenco/JÚLIO.jpg
         name: Julio Nascimento
         role: ''
-        number: ''
+        number: '3'
         nationality: ''
       - photo: /assets/img/elenco/ANDRÉ-RADIJA.jpg
         name: André Radija
         role: ''
-        number: ''
+        number: '16'
         nationality: ''
       - photo: /assets/img/elenco/IRAN.jpg
         name: Iran Sidny
         role: ''
-        number: ''
+        number: '4'
         nationality: ''
       - photo: /assets/img/elenco/MAURÍCIO.jpg
         name: Maurício
         role: ''
-        number: ''
+        number: '25'
         nationality: ''
       - photo: /assets/img/elenco/IGOR-NUNES.jpg
         name: Igor Nunes
         role: ''
-        number: ''
+        number: '22'
         nationality: ''
       - photo: /assets/img/elenco/CARLOS-EDUARDO.jpg
         name: Carlos Eduardo
         role: ''
-        number: ''
+        number: '15'
         nationality: ''
   - position: Meio-campistas
     players:
       - photo: /assets/img/elenco/FELIPE-PARÁ.jpg
         name: Felipe Pará
         role: ''
-        number: ''
+        number: '5'
         nationality: ''
       - photo: /assets/img/elenco/RAILSON.jpg
         name: Railson Carvalho
         role: ''
-        number: ''
+        number: '8'
         nationality: ''
       - photo: /assets/img/elenco/JORGE.jpg
         name: Jorge Rocha
         role: ''
-        number: ''
+        number: '10'
         nationality: ''
       - photo: /assets/img/elenco/PEU.jpg
         name: Peu
         role: ''
-        number: ''
+        number: '18'
         nationality: ''
       - photo: /assets/img/elenco/Guthierres.jpg
         name: Guthierres
         role: ''
-        number: ''
+        number: '20'
         nationality: ''
       - photo: /assets/img/elenco/PEDRO-LUCAS.jpg
         name: Pedro Lucas
         role: ''
-        number: ''
+        number: '28'
         nationality: ''
       - photo: /assets/img/elenco/PLOTAGEM-RHUAN.jpg
         name: Rhuan Silva
         role: ''
-        number: ''
+        number: '17'
         nationality: ''
       - photo: /assets/img/elenco/PEDRO-HENRIQUE.jpg
         name: Pedro Henrique
         role: ''
-        number: ''
+        number: '29'
         nationality: ''
   - position: Atacantes
     players:
       - photo: /assets/img/elenco/FABRÍCIO.jpg
         name: Fabrício
         role: ''
-        number: ''
+        number: '7'
         nationality: ''
       - photo: /assets/img/elenco/JOÃO-CELERI.jpg
         name: João Celeri
         role: ''
-        number: ''
+        number: '9'
         nationality: ''
       - photo: /assets/img/elenco/PIMENTINHA.jpg
         name: Pimentinha
         role: ''
-        number: ''
+        number: '11'
         nationality: ''
       - photo: /assets/img/elenco/LUÍS-GUSTAVO.jpg
         name: Luís Gustavo
         role: ''
-        number: ''
+        number: '26'
         nationality: ''
       - photo: /assets/img/elenco/KESSINHO.jpg
         name: Kessinho
         role: ''
-        number: ''
+        number: '21'
         nationality: ''
       - photo: /assets/img/elenco/RAFAEL.jpg
         name: Rafael
         role: ''
-        number: ''
+        number: '19'
         nationality: ''
       - photo: /assets/img/elenco/ELISEU-MANUEL.jpg
         name: Eliseu Manuel
         role: ''
-        number: ''
+        number: '27'
         nationality: ''
   - position: Comissão Técnica
     players:
