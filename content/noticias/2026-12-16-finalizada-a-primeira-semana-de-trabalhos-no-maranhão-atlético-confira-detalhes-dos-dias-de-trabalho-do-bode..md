@@ -1,5 +1,5 @@
 ---
-title: Finalizada a primeira semana de trabalhos no Maranhão Atlético; Confira detalhes dos dias de trabalho do Bode.
+title: Finalizada a primeira semana de trabalhos no Maranhão Atlético; Confira detalhes dos dias de trabalho do Bode
 date: 2026-12-05
 category: Boletim de treino
 image: /assets/img/noticias/WhatsApp Image 2026-12-15 at 11.21.41.jpeg
