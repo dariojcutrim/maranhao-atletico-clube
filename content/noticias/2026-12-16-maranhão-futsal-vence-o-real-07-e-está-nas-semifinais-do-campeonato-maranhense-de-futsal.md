@@ -4,9 +4,9 @@ date: 2026-12-11
 category: Resultados
 image: /assets/img/noticias/WhatsApp Image 2026-12-16 at 08.31.34.jpeg
 image_alt: ''
-image_credit: ''
+image_credit: LAÉCIO FONTENELE
 summary: O quadricolor domina do começo ao fim e vence a partida pelo placar de 4x0
-author: ''
+author: Erick Almeida
 author_position: topo
 draft: false
 ---
