@@ -6,7 +6,7 @@ image: /assets/img/noticias/ANÚNCIO WELLINGTON.jpg.jpeg
 image_alt: ''
 image_credit: ''
 summary: O atleta de 25 anos chega ao bode após passagem por Portuguesa Santista-SP, Paju Citizen da Coreia do Sul, Patrocinense e por último estava no Central-PE.
-author: ''
+author: Erick Almeida
 author_position: topo
 draft: false
 ---
