@@ -6,7 +6,7 @@ image: /assets/img/noticias/ANÚNCIO CARLOS EDUARDO.jpg.jpeg
 image_alt: ''
 image_credit: ''
 summary: Goleiro Carlos Eduardo chega para compor o grupo de arqueiros do Bode para 2027
-author: ''
+author: Erick Almeida
 author_position: topo
 draft: false
 ---
