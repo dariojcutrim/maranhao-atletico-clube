@@ -1,5 +1,5 @@
 ---
-title: O Maranhão Atlético inicia a segunda semana de Pré temporada visando 2027
+title: O Maranhão Atlético inicia a segunda semana de pré temporada visando 2027
 date: 2026-12-07
 category: Boletim de treino
 image: /assets/img/noticias/WhatsApp Image 2026-12-15 at 11.21.30.jpeg
