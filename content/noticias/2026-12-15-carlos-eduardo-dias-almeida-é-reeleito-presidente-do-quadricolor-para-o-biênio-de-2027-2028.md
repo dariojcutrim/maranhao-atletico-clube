@@ -6,7 +6,7 @@ image: /assets/img/noticias/WhatsApp Image 2026-12-15 at 10.36.24.jpeg
 image_alt: ''
 image_credit: IURY OLIVEIRA / MAC
 summary: ''
-author: ''
+author: Erick Almeida
 author_position: topo
 draft: false
 ---
