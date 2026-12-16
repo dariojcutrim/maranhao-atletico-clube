@@ -6,7 +6,7 @@ image: /assets/img/noticias/WhatsApp Image 2026-12-15 at 11.00.58.jpeg
 image_alt: ''
 image_credit: ''
 summary: ''
-author: ''
+author: Erick Almeida
 author_position: topo
 draft: false
 ---
