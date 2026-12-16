@@ -5,8 +5,8 @@ category: Notícias do clube
 image: /assets/img/noticias/ANÚNCIO RHUAN.jpg.jpeg
 image_alt: ''
 image_credit: ''
-summary: Atleta de 18 anos chega para compor o elenco quadricolor para a temporada 2027.
-author: ''
+summary: O atleta de 18 anos chega para compor o elenco quadricolor para a temporada 2027.
+author: Erick Almeida
 author_position: topo
 draft: false
 ---
