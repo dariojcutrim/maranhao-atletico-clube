@@ -159,6 +159,11 @@ groups:
         role: ''
         number: '27'
         nationality: ''
+      - photo: /assets/img/elenco/IMG_3777.jpeg
+        name: Clessione
+        role: ''
+        number: '31'
+        nationality: ''
   - position: Comissão Técnica
     players:
       - photo: ''
