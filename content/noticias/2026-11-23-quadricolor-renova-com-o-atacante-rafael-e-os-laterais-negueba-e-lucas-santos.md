@@ -1,5 +1,5 @@
 ---
-title: Quadricolor renova com o atacante Rafael e os laterais Negueba e Lucas Santos
+title: O Quadricolor renova com o atacante Rafael e os laterais Negueba e Lucas Santos
 date: 2026-09-17
 category: Notícias do clube
 image: /assets/img/noticias/WhatsApp Image 2026-09-08 at 12.06.34.jpeg
