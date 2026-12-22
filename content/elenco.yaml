@@ -237,19 +237,24 @@ groups:
         nationality: ''
   - position: Comunicação
     players:
-      - photo: /assets/img/elenco/IURY.jpg
+      - photo: /assets/img/elenco/iury-oliveira.jpeg
         name: Iury Oliveira
         role: Fotógrafo & Marketing
         number: ''
         nationality: ''
-      - photo: /assets/img/elenco/ERICK.jpg
+      - photo: /assets/img/elenco/ERICK-ALMEIDA.jpeg
         name: Erick Almeida
         role: Assessor de Imprensa & Social Media
         number: ''
         nationality: ''
-      - photo: /assets/img/elenco/CAROL.jpg
+      - photo: /assets/img/elenco/Carol-Mazoro.jpeg
         name: Carol Mazoro
         role: Comercial & Marketing
+        number: ''
+        nationality: ''
+      - photo: /assets/img/elenco/saul.jpeg
+        name: Saul Vitor
+        role: Designer
         number: ''
         nationality: ''
 meta:
