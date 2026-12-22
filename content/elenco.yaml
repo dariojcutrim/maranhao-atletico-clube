@@ -166,17 +166,17 @@ groups:
         nationality: ''
   - position: Comissão Técnica
     players:
-      - photo: ''
+      - photo: /assets/img/elenco/MAURICIO-COPERTINO.jpeg
         name: Maurício Copertino
         role: Técnico
         number: ''
         nationality: ''
-      - photo: ''
+      - photo: /assets/img/elenco/MÁRIO-RAMALHO.jpeg
         name: Mário Ramalho
         role: Auxíliar Técnico
         number: ''
         nationality: ''
-      - photo: ''
+      - photo: /assets/img/elenco/matheus-alvarez.jpeg
         name: Matheus Alvarez
         role: Analista de Desempenho
         number: ''
