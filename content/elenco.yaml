@@ -203,19 +203,19 @@ groups:
         nationality: ''
   - position: Departamento Médico
     players:
-      - photo: /assets/img/elenco/SITE.jpg-01.jpg.jpeg
+      - photo: /assets/img/elenco/rodrigo-loureiro.jpeg
         name: Rodrigo Loureiro
         role: Coordenador do Departamento Médico & Fisioterapeuta
         number: ''
         nationality: ''
-      - photo: /assets/img/elenco/8.jpg
+      - photo: /assets/img/elenco/leonardo-milhomem.jpeg
         name: Leonardo Milhomem
         role: Fisioterapeuta
         number: ''
         nationality: ''
   - position: Staff
     players:
-      - photo: /assets/img/elenco/3.jpg
+      - photo: /assets/img/elenco/Dominguinhos.jpeg
         name: Dominguinhos
         role: Roupeiro
         number: ''
@@ -225,12 +225,12 @@ groups:
         role: Massagista
         number: ''
         nationality: ''
-      - photo: /assets/img/elenco/2.jpg
+      - photo: /assets/img/elenco/LUCAS.jpeg
         name: Lucas
         role: Auxíliar de Rouparia
         number: ''
         nationality: ''
-      - photo: /assets/img/elenco/SITE-05.jpg.jpeg
+      - photo: /assets/img/elenco/sabiá.jpeg
         name: Antônio Carlos Sabiá
         role: Supervisor
         number: ''
