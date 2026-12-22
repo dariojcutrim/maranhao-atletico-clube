@@ -30,55 +30,55 @@ groups:
         role: ''
         number: '2'
         nationality: ''
-      - photo: /assets/img/elenco/VIEIRA.jpg
-        name: Wellington Vieira
-        role: ''
-        number: '14'
-        nationality: ''
-      - photo: /assets/img/elenco/ALMEIDA.jpg
-        name: Luis Felipe Almeida
-        role: ''
-        number: '30'
-        nationality: ''
-      - photo: /assets/img/elenco/FERNANDO.jpg
-        name: Edson Fernando Diniz
-        role: ''
-        number: '13'
-        nationality: ''
-      - photo: /assets/img/elenco/LUCAS-SANTOS.jpg
-        name: Lucas Santos
-        role: ''
-        number: '6'
-        nationality: ''
       - photo: /assets/img/elenco/JÚLIO.jpg
         name: Julio Nascimento
         role: ''
         number: '3'
-        nationality: ''
-      - photo: /assets/img/elenco/ANDRÉ-RADIJA.jpg
-        name: André Radija
-        role: ''
-        number: '16'
         nationality: ''
       - photo: /assets/img/elenco/IRAN.jpg
         name: Iran Sidny
         role: ''
         number: '4'
         nationality: ''
-      - photo: /assets/img/elenco/MAURÍCIO.jpg
-        name: Maurício
+      - photo: /assets/img/elenco/LUCAS-SANTOS.jpg
+        name: Lucas Santos
         role: ''
-        number: '25'
+        number: '6'
+        nationality: ''
+      - photo: /assets/img/elenco/FERNANDO.jpg
+        name: Edson Fernando Diniz
+        role: ''
+        number: '13'
+        nationality: ''
+      - photo: /assets/img/elenco/VIEIRA.jpg
+        name: Wellington Vieira
+        role: ''
+        number: '14'
+        nationality: ''
+      - photo: /assets/img/elenco/CARLOS-EDUARDO.jpg
+        name: Carlos Eduardo
+        role: ''
+        number: '15'
+        nationality: ''
+      - photo: /assets/img/elenco/ANDRÉ-RADIJA.jpg
+        name: André Radija
+        role: ''
+        number: '16'
         nationality: ''
       - photo: /assets/img/elenco/IGOR-NUNES.jpg
         name: Igor Nunes
         role: ''
         number: '22'
         nationality: ''
-      - photo: /assets/img/elenco/CARLOS-EDUARDO.jpg
-        name: Carlos Eduardo
+      - photo: /assets/img/elenco/MAURÍCIO.jpg
+        name: Maurício
         role: ''
-        number: '15'
+        number: '25'
+        nationality: ''
+      - photo: /assets/img/elenco/ALMEIDA.jpg
+        name: Luis Felipe Almeida
+        role: ''
+        number: '30'
         nationality: ''
   - position: Meio-campistas
     players:
