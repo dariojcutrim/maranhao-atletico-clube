@@ -1,5 +1,5 @@
 ---
-title: Concluído mais um dia de trabalhos nesta quarta feira (16) no quadricolor
+title: Concluído mais um dia de trabalhos nesta quarta feira (16) no Maranhão Atlético
 date: 2026-12-16
 category: Boletim de treino
 image: /assets/img/noticias/WhatsApp Image 2026-12-16 at 18.32.37.jpeg
