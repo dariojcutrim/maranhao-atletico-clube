@@ -252,14 +252,14 @@ groups:
         role: Assessor de Imprensa & Social Media
         number: ''
         nationality: ''
-      - photo: /assets/img/elenco/Carol-Mazoro.jpeg
-        name: Carol Mazoro
-        role: Comercial & Marketing
-        number: ''
-        nationality: ''
       - photo: /assets/img/elenco/saul.jpeg
         name: Saul Vitor
         role: Designer
+        number: ''
+        nationality: ''
+      - photo: /assets/img/elenco/Carol-Mazoro.jpeg
+        name: Carol Mazoro
+        role: Comercial & Marketing
         number: ''
         nationality: ''
 meta:
