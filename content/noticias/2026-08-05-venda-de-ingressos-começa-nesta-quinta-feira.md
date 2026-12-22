@@ -1,5 +1,5 @@
 ---
-title: Venda de ingressos começa nesta quinta feira.
+title: Venda de ingressos começa nesta quinta feira
 date: 2026-08-06
 category: Venda de ingressos
 image: /assets/img/noticias/WhatsApp Image 2026-08-05 at 13.55.26.jpeg
