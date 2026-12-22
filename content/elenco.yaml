@@ -215,6 +215,11 @@ groups:
         nationality: ''
   - position: Staff
     players:
+      - photo: /assets/img/elenco/José-rui.jpeg
+        name: José Rui Aires
+        role: Executivo de Futebol
+        number: ''
+        nationality: ''
       - photo: /assets/img/elenco/Dominguinhos.jpeg
         name: Dominguinhos
         role: Roupeiro
