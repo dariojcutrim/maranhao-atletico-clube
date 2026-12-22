@@ -97,6 +97,11 @@ groups:
         role: ''
         number: '10'
         nationality: ''
+      - photo: /assets/img/elenco/PLOTAGEM-RHUAN.jpg
+        name: Rhuan Silva
+        role: ''
+        number: '17'
+        nationality: ''
       - photo: /assets/img/elenco/PEU.jpg
         name: Peu
         role: ''
@@ -111,11 +116,6 @@ groups:
         name: Pedro Lucas
         role: ''
         number: '28'
-        nationality: ''
-      - photo: /assets/img/elenco/PLOTAGEM-RHUAN.jpg
-        name: Rhuan Silva
-        role: ''
-        number: '17'
         nationality: ''
       - photo: /assets/img/elenco/PEDRO-HENRIQUE.jpg
         name: Pedro Henrique
@@ -139,20 +139,20 @@ groups:
         role: ''
         number: '11'
         nationality: ''
-      - photo: /assets/img/elenco/LUÍS-GUSTAVO.jpg
-        name: Luís Gustavo
+      - photo: /assets/img/elenco/RAFAEL.jpg
+        name: Rafael
         role: ''
-        number: '26'
+        number: '19'
         nationality: ''
       - photo: /assets/img/elenco/KESSINHO.jpg
         name: Kessinho
         role: ''
         number: '21'
         nationality: ''
-      - photo: /assets/img/elenco/RAFAEL.jpg
-        name: Rafael
+      - photo: /assets/img/elenco/LUÍS-GUSTAVO.jpg
+        name: Luís Gustavo
         role: ''
-        number: '19'
+        number: '26'
         nationality: ''
       - photo: /assets/img/elenco/ELISEU-MANUEL.jpg
         name: Eliseu Manuel
