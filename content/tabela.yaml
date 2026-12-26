@@ -2,8 +2,8 @@ title: Tabela do Campeonato
 subtitle: Classificação atualizada das competições que o Maranhão Atlético Clube disputa
 competitions:
   - name: Campeonato Maranhense
-    image: ''
-    updated: ''
+    image: /assets/img/tabela/IMG_3969.jpeg
+    updated: 2026-12-26
     note: ''
   - name: Copa do Nordeste
     image: ''
