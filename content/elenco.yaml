@@ -100,7 +100,7 @@ groups:
       - photo: /assets/img/elenco/PLOTAGEM-RHUAN.jpg
         name: Rhuan Silva
         role: ''
-        number: '17'
+        number: ''
         nationality: ''
       - photo: /assets/img/elenco/PEU.jpg
         name: Peu
@@ -120,7 +120,7 @@ groups:
       - photo: /assets/img/elenco/PEDRO-HENRIQUE.jpg
         name: Pedro Henrique
         role: ''
-        number: '29'
+        number: ''
         nationality: ''
   - position: Atacantes
     players:
@@ -162,7 +162,7 @@ groups:
       - photo: /assets/img/elenco/IMG_3777.jpeg
         name: Clessione
         role: ''
-        number: '31'
+        number: '29'
         nationality: ''
   - position: Comissão Técnica
     players:
@@ -181,7 +181,7 @@ groups:
         role: Analista de Desempenho
         number: ''
         nationality: ''
-      - photo: /assets/img/elenco/SITE-02.jpg.jpeg
+      - photo: /assets/img/elenco/IMG_3980.jpeg
         name: Otávio Everton
         role: Preparador Físico
         number: ''
@@ -215,7 +215,7 @@ groups:
         nationality: ''
   - position: Staff
     players:
-      - photo: /assets/img/elenco/José-rui.jpeg
+      - photo: /assets/img/elenco/IMG_3978.jpeg
         name: José Rui Aires
         role: Executivo de Futebol
         number: ''
@@ -225,7 +225,7 @@ groups:
         role: Roupeiro
         number: ''
         nationality: ''
-      - photo: /assets/img/elenco/1.jpg
+      - photo: /assets/img/elenco/IMG_3979.jpeg
         name: Ronaldo Budega
         role: Massagista
         number: ''
