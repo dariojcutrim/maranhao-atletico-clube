@@ -1,5 +1,5 @@
 ---
-title: O quadricolor finaliza os trabalhos antes da para para o natal
+title: O quadricolor finaliza os trabalhos antes da pausa para o natal
 date: 2026-12-23
 category: Boletim de treino
 image: /assets/img/noticias/IMG_3967.jpeg
