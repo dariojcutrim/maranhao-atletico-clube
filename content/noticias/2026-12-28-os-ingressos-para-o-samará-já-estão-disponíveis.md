@@ -17,7 +17,7 @@ O quadricolor enfrenta o Sampaio Corrêa em jogo amistoso para fechar os jogos p
 
 E os ingressos para este duelo já estão disponíveis. Confira local, preço e setores para esta partida. 
 
-Os ingressos on-line também estão disponíveis, o link está disponível no story. 
+Os ingressos on-line também estão disponíveis no site [Zig Tickets](https://zig.tickets/evento/mac-x-sampaio-correia)
 
 Venha ver o Bode de 2027 e apoiar em busca da vitória! 👊🏼🇹🇭
 
