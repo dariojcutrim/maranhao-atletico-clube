@@ -2,7 +2,7 @@
 title: Os ingressos para o Samará já estão disponíveis
 date: 2026-12-26
 category: Venda de ingressos
-image: /assets/img/noticias/IMG_4080.jpeg
+image: /assets/img/noticias/IMG_3971.jpeg
 image_alt: ''
 image_credit: IURY OLIVEIRA / MAC
 summary: A venda tanto on-line quanto física já está iniciada para o amistoso do dia 30
